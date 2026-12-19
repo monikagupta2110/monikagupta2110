@@ -14,39 +14,17 @@ I'm particularly interested in **Customer Analytics, Business Intelligence, Mark
 
 ## 🛠️ Technical Skills
 
-**Programming & Data Analysis**
-- Python, Pandas, NumPy
-- Exploratory Data Analysis (EDA)
-- Statistical Analysis, Hypothesis Testing
+**Programming & Data Analysis:** Python, Pandas, NumPy, EDA, Statistical Analysis, Hypothesis Testing
 
-**SQL & Databases**
-- MySQL, PostgreSQL, MS SQL Server
-- Joins, CTEs, Subqueries, Window Functions
-- Aggregations, Query Optimization
+**SQL & Databases:** MySQL, PostgreSQL, MS SQL Server, Joins, CTEs, Subqueries, Window Functions
 
-**Business Intelligence & Visualization**
-- Power BI, DAX, Power Query
-- Tableau, Looker Studio
-- Interactive Dashboards, KPI Development
+**BI & Visualization:** Power BI, DAX, Power Query, Tableau, Looker Studio
 
-**Microsoft Excel**
-- Advanced Excel, PivotTables
-- XLOOKUP, VLOOKUP, INDEX-MATCH
-- Power Query, Conditional Formatting
-- VBA Macros, Dashboard Development
+**Microsoft Excel:** Advanced Excel, PivotTables, XLOOKUP, INDEX-MATCH, VBA Macros, Dashboards
 
-**Data Processing & Engineering Concepts**
-- Data Cleaning, Transformation, Validation
-- Data Modeling, ETL
-- Data Profiling, Data Quality
-- Data Ingestion
+**Data Processing:** Data Cleaning, Data Transformation, Data Validation, Data Modeling, ETL, Data Quality
 
-**Tools & Productivity**
-- Jupyter Notebook, MySQL Workbench
-- VS Code, Git, GitHub
-- ChatGPT, Generative AI, Prompt Engineering
-
----
+**Tools & AI:** Jupyter Notebook, MySQL Workbench, VS Code, Git, GitHub, ChatGPT, Prompt Engineering
 
 ## 💼 Professional Experience
 
