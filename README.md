@@ -148,23 +148,6 @@ Analyzed 10,000+ student AI-assistant sessions to understand usage patterns and 
 
 ---
 
-## 🚀 Currently Learning & Building
-
-**Customer & Marketing Analytics**
-
-Currently studying and rebuilding selected components of an existing Customer & Marketing Analytics repository to strengthen my understanding of:
-
-- Customer segmentation and RFM analysis.
-- Cohort analysis and customer retention.
-- Marketing campaign performance.
-- Advanced SQL and analytical problem-solving.
-- Python-based data analysis and predictive modeling.
-- Power BI dashboard development.
-
-My focus is on understanding the business logic, technical implementation, and analytical decisions behind every component.
-
----
-
 ## 🎓 Education
 
 **Bachelor of Technology – Computer Science**  
