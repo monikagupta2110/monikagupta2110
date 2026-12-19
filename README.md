@@ -140,9 +140,12 @@ Kids Care Higher Secondary School
 
 ## 📜 Certifications & Achievements
 
+## 📜 Certifications & Achievements
+
 - Data Analytics Training – Universal Informatics (2025)
+- Programming in Java – NPTEL (2024)
 - Java 17 Masterclass – Udemy (2024)
-- Solved 100+ coding problems on Coding Ninjas.
+- Solved 100+ coding problems on Coding Ninjas, strengthening problem-solving and analytical skills.
 
 ---
 
