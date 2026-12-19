@@ -97,6 +97,7 @@ Analyzed NYC 311 service requests to understand service demand, agency workload,
 - Performed duplicate, completeness, unmatched-record, and referential-integrity checks, achieving zero unmatched records.
 
 **Focus:** Operational Analytics, SQL Data Modeling, KPI Tracking, Service Performance.
+🔗 [View Project](https://github.com/monikagupta2110/nyc-311-service-requests-analysis-sql-powerbi)
 
 ### 3. Global Fashion Retail Sales Analysis
 **MySQL**
